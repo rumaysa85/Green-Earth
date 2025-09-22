@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Green Earth – Plant a Tree</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav__brand">Green Earth</div>
+    <nav class="nav__menu">
+      <a href="#about">About</a>
+      <a href="#impact">Impact</a>
+      <a href="#catalog">Plant a Tree</a>
+    </nav>
+    <a class="btn btn--primary" href="#donate">Plant a Tree</a>
+    <button class="nav__toggle" aria-label="Menu"></button>
+  </header>
+
+  <section class="hero" id="home">
+    <img class="hero__leaf hero__leaf--l" src="assets/hero-leaf1.png" alt="" />
+    <img class="hero__leaf hero__leaf--r" src="assets/hero-leaf2.png" alt="" />
+    <div class="hero__content container">
+      <h2>Plant a Tree, Grow a Future</h2>
+      <p>Join us in our mission to plant 1 million trees and make the Earth greener for future generations</p>
+      <a class="btn btn--accent" href="#catalog">Get Involved</a>
+    </div>
+  </section>
+
+  <section class="catalog container" id="catalog">
+    <aside class="catalog__filters">
+      <h3>Categories</h3>
+      <div id="categories" class="pill-list">
+        <button class="pill pill--active">All Trees</button>
+        <button class="pill">Fruit Tree</button>
+        <button class="pill">Flowering Trees</button>
+        <button class="pill">Medicinal Tree</button>
+        <button class="pill">Timber Tree</button>
+        <button class="pill">Evergreen Tree</button>
+        <button class="pill">Ornamental Plants</button>
+      </div>
+    </aside>
+    <div class="catalog__grid">
+      <h2>Choose Your Trees</h2>
+      <div id="grid" class="grid">
+        <article class="card tree">
+          <img src="assets/mango-tree.png" alt="Mango Tree" />
+          <h4>Mango Tree</h4>
+          <p>A fast-growing tree that provides delicious fruit and ample shade.</p>
+          <div class="meta">
+            <span class="card__tag">Fruit Tree</span>
+            <strong class="price">৳180</strong>
+          </div>
+          <button class="btn btn--primary add-to-cart">Add to Cart</button>
+        </article>
+        <article class="card tree">
+          <img src="assets/neem-tree.png" alt="Neem Tree" />
+          <h4>Neem Tree</h4>
+          <p>Known for its medicinal properties and its resilience in various climates.</p>
+          <div class="meta">
+            <span class="card__tag">Medicinal Tree</span>
+            <strong class="price">৳150</strong>
+          </div>
+          <button class="btn btn--primary add-to-cart">Add to Cart</button>
+        </article>
+        <article class="card tree">
+          <img src="assets/banyan-tree.png" alt="Banyan Tree" />
+          <h4>Banyan Tree</h4>
+          <p>A large, long-living tree that supports a wide range of biodiversity.</p>
+          <div class="meta">
+            <span class="card__tag">Evergreen Tree</span>
+            <strong class="price">৳200</strong>
+          </div>
+          <button class="btn btn--primary add-to-cart">Add to Cart</button>
+        </article>
+        <article class="card tree">
+          <img src="assets/jackfruit-tree.png" alt="Jackfruit Tree" />
+          <h4>Jackfruit Tree</h4>
+          <p>The national fruit of Bangladesh, this tree is both iconic and provides large fruit.</p>
+          <div class="meta">
+            <span class="card__tag">Fruit Tree</span>
+            <strong class="price">৳190</strong>
+          </div>
+          <button class="btn btn--primary add-to-cart">Add to Cart</button>
+        </article>
+        <article class="card tree">
+          <img src="assets/teak-tree.png" alt="Teak Tree" />
+          <h4>Teak Tree</h4>
+          <p>Valued for its high-quality timber and durability, a great long-term investment.</p>
+          <div class="meta">
+            <span class="card__tag">Timber Tree</span>
+            <strong class="price">৳250</strong>
+          </div>
+          <button class="btn btn--primary add-to-cart">Add to Cart</button>
+        </article>
+        <article class="card tree">
+          <img src="assets/arjun-tree.png" alt="Arjun Tree" />
+          <h4>Arjun Tree</h4>
+          <p>A medicinal tree, often found near rivers, known for its bark's healing properties.</p>
+          <div class="meta">
+            <span class="card__tag">Medicinal Tree</span>
+            <strong class="price">৳160</strong>
+          </div>
+          <button class="btn btn--primary add-to-cart">Add to Cart</button>
+        </article>
+      </div>
+    </div>
+    <aside class="catalog__cart" aria-label="Cart">
+      <h3>Your Cart</h3>
+      <ul id="cart-list" class="cart__list">
+        </ul>
+      <div class="cart__total">Total: <strong id="cart-total">৳0</strong></div>
+      <button id="clear-cart" class="btn btn--ghost">Clear</button>
+    </aside>
+  </section>
+
+  <section class="about container" id="about">
+    <div class="about__media">
+      <img src="assets/about.png" alt="A small green plant growing" />
+    </div>
+    <div class="about__copy">
+      <h2>About the Campaign</h2>
+      <p>Green Earth is a global tree plantation initiative dedicated to fighting climate change. Since our start, we planted over 500,000 trees worldwide. By joining our campaign, you help restore forests, create habitats for wildlife, and combat global warming.</p>
+      <ul class="checks">
+        <li>Restoration of natural habitats</li>
+        <li>Improving of air quality</li>
+        <li>Support for local communities</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="impact" id="impact">
+    <div class="container">
+      <h2>Our Impact</h2>
+      <div class="cards">
+        <article class="card">
+          <h3 id="stat-trees">500K+</h3>
+          <p>Trees Planted</p>
+        </article>
+        <article class="card">
+          <h3 id="stat-carbon">120+</h3>
+          <p>Communities Involved</p>
+        </article>
+        <article class="card">
+          <h3 id="stat-survival">30+</h3>
+          <p>Countries Reached</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="donate">
+    <div class="cta__box">
+      <h2>Plant a Tree Today</h2>
+      <form id="donation-form" class="form">
+        <div class="field">
+          <input id="name" name="name" placeholder="Your Name" required />
+        </div>
+        <div class="field">
+          <input id="email" name="email" type="email" placeholder="Your Email Address" required />
+        </div>
+        <div class="field">
+          <select id="count" name="count" required>
+            <option value="">Number of Trees</option>
+            <option value="1">1 Tree</option>
+            <option value="5">5 Trees</option>
+            <option value="10">10 Trees</option>
+            <option value="20">20 Trees</option>
+          </select>
+        </div>
+        <button class="btn btn--accent" type="submit">Donate Now</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2025 Green Earth. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
